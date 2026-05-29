@@ -1,0 +1,1 @@
+DOWNLOADS_FOLDER = "/Users/arnauldduprincekegnikentsa/Downloads"
